@@ -1,0 +1,1 @@
+"""Pakiet główny aplikacji backendowej systemu zgłaszania usterek."""
